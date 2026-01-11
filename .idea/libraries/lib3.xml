@@ -1,0 +1,14 @@
+<component name="libraryTable">
+  <library name="lib3">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/lib/derbyclient.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/lib/gf-client.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/lib/derby.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/lib/javaee-api-6.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/lib/derbynet.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/lib/jakarta.jakartaee-api-10.0.0.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

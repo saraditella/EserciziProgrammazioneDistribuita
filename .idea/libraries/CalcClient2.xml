@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="CalcClient2">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcClient/dist/CalcClient.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

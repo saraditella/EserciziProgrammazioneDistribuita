@@ -1,0 +1,13 @@
+<component name="libraryTable">
+  <library name="SARADITELLA_EE">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Progetto_SARADITELLA_EE/SARADITELLA_EE/SARADITELLA_BiciJMSClient.zip!/" />
+      <root url="jar://$PROJECT_DIR$/Progetto_SARADITELLA_EE/SARADITELLA_EE/SARADITELLA_BiciWebClient.zip!/" />
+      <root url="jar://$PROJECT_DIR$/Progetto_SARADITELLA_EE/SARADITELLA_EE/SARADITELLA_BiciJMSClient2.zip!/" />
+      <root url="jar://$PROJECT_DIR$/Progetto_SARADITELLA_EE/SARADITELLA_EE/SARADITELLA_BiciBean.zip!/" />
+      <root url="jar://$PROJECT_DIR$/Progetto_SARADITELLA_EE/SARADITELLA_EE/SARADITELLA_BiciStdClient.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

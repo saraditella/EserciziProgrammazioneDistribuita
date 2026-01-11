@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="BookstoreAnt">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/Persistence_Excersise/BookstoreAnt/dist/BookstoreAnt.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

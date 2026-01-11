@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="SanremoClient">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoClient/dist/SanremoClient.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

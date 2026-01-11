@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/201125/201125.iml" filepath="$PROJECT_DIR$/Laboratorio/201125/201125.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/AgenziaClient/AgenziaClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/AgenziaClient/AgenziaClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/AgenziaEJB/AgenziaEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/AgenziaEJB/AgenziaEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/AgenziaWebClient/AgenziaWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/AgenziaWebClient/AgenziaWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcClient/CalcClient.iml" filepath="$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcClient/CalcClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcServer/CalcServer.iml" filepath="$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcServer/CalcServer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Calcio/CalcioClient/CalcioClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Calcio/CalcioClient/CalcioClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Calcio/CalcioEJB/CalcioEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/Calcio/CalcioEJB/CalcioEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Calcio/CalcioJMSClient/CalcioJMSClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Calcio/CalcioJMSClient/CalcioJMSClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Calcio/CalcioWebClient/CalcioWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Calcio/CalcioWebClient/CalcioWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/CasaJMSClient/CasaJMSClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/AgenziaImmobiliare/CasaJMSClient/CasaJMSClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Cinema/CinemaClient/CinemaClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Cinema/CinemaClient/CinemaClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Cinema/CinemaEJB/CinemaEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/Cinema/CinemaEJB/CinemaEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Cinema/CinemaJMSClient/CinemaJMSClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Cinema/CinemaJMSClient/CinemaJMSClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Cinema/CinemaWebClient/CinemaWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Cinema/CinemaWebClient/CinemaWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Correntista/CorrentistaClient/CorrentistaClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Correntista/CorrentistaClient/CorrentistaClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Correntista/CorrentistaEJB/CorrentistaEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/Correntista/CorrentistaEJB/CorrentistaEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Correntista/CorrentistaWebClient/CorrentistaWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Correntista/CorrentistaWebClient/CorrentistaWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaClient/EnotecaClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaClient/EnotecaClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaEJB/EnotecaEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaEJB/EnotecaEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaJMSClient/EnotecaJMSClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaJMSClient/EnotecaJMSClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaWebClient/EnotecaWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Enoteca/EnotecaWebClient/EnotecaWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/161025/Es1/Es1.iml" filepath="$PROJECT_DIR$/Laboratorio/161025/Es1/Es1.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/181025/Es3/Es10.iml" filepath="$PROJECT_DIR$/Laboratorio/181025/Es3/Es10.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/061025/Es1/Es11.iml" filepath="$PROJECT_DIR$/Laboratorio/061025/Es1/Es11.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/161025/Es2/Es2.iml" filepath="$PROJECT_DIR$/Laboratorio/161025/Es2/Es2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/061025/Es2/Es3.iml" filepath="$PROJECT_DIR$/Laboratorio/061025/Es2/Es3.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/161025/Es4/Es4.iml" filepath="$PROJECT_DIR$/Laboratorio/161025/Es4/Es4.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/061025/Es3/Es5.iml" filepath="$PROJECT_DIR$/Laboratorio/061025/Es3/Es5.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/061025/Es4/Es6.iml" filepath="$PROJECT_DIR$/Laboratorio/061025/Es4/Es6.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/061025/Es5/Es7.iml" filepath="$PROJECT_DIR$/Laboratorio/061025/Es5/Es7.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/181025/Es2/Es8.iml" filepath="$PROJECT_DIR$/Laboratorio/181025/Es2/Es8.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/181025/Es1/Es9.iml" filepath="$PROJECT_DIR$/Laboratorio/181025/Es1/Es9.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Esame/EsameClient/EsameClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Esame/EsameClient/EsameClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Esame/EsameEJB/EsameEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/Esame/EsameEJB/EsameEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Esame/EsameJMSClient/EsameJMSClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Esame/EsameJMSClient/EsameJMSClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Esame/EsameWebClient/EsameWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Esame/EsameWebClient/EsameWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/EserciziProgrammazioneDistribuita.iml" filepath="$PROJECT_DIR$/.idea/EserciziProgrammazioneDistribuita.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/ExamClient.iml" filepath="$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/ExamClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamEJB/ExamEJB.iml" filepath="$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamEJB/ExamEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/Messaging/JMSMotoClient/JMSMotoClient.iml" filepath="$PROJECT_DIR$/Esercitazioni/Messaging/JMSMotoClient/JMSMotoClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/Messaging/JMSMotoServer/JMSMotoServer.iml" filepath="$PROJECT_DIR$/Esercitazioni/Messaging/JMSMotoServer/JMSMotoServer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/211125/JobScheduling/JobScheduling.iml" filepath="$PROJECT_DIR$/Laboratorio/211125/JobScheduling/JobScheduling.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Laboratorio/211125/JobScheduling_2/JobScheduling_2.iml" filepath="$PROJECT_DIR$/Laboratorio/211125/JobScheduling_2/JobScheduling_2.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/Persistence_Excersise/Persistence_Excersise.iml" filepath="$PROJECT_DIR$/Esercitazioni/Persistence_Excersise/Persistence_Excersise.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoClient/SanremoClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoClient/SanremoClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoEJB/SanremoEJB.iml" filepath="$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoEJB/SanremoEJB.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoJMSClient/SanremoJMSClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoJMSClient/SanremoJMSClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoWebClient/SanremoWebClient.iml" filepath="$PROJECT_DIR$/Prove_Esame/Sanremo/SanremoWebClient/SanremoWebClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/Web_Service/WeatherClient/WeatherClient.iml" filepath="$PROJECT_DIR$/Esercitazioni/Web_Service/WeatherClient/WeatherClient.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Esercitazioni/Web_Service/WeatherWS/WeatherWS.iml" filepath="$PROJECT_DIR$/Esercitazioni/Web_Service/WeatherWS/WeatherWS.iml" />
+    </modules>
+  </component>
+</project>

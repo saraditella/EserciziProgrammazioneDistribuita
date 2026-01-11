@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="lib4">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcClient/dist/lib/jakarta.jakartaee-api-10.0.0.jar!/" />
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_Excersise/CalcClient/dist/lib/gf-client.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>

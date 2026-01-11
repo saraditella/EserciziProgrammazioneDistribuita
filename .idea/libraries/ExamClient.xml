@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="ExamClient">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/Esercitazioni/EJB_With_Persistence_Excersise/ExamClient/dist/ExamClient.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
